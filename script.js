@@ -213,14 +213,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function copyToClipboard() {
-        const text = `Hasil Kalkulator MBG:\n${resDays.textContent} Hari MBG\n(${resWeeks.textContent} Minggu / ${resMonths.textContent} Bulan)\n\nDihitung via Kalkulator MBG`;
+        const text = `Hasil Kalkulator MBG:\n${resDays.textContent} Hari MBG\n(${resWeeks.textContent} Minggu / ${resMonths.textContent} Bulan)\n\nDihitung via: https://kalkulator-mbg-hazel.vercel.app/`;
         navigator.clipboard.writeText(text).then(() => {
             showToast('Hasil disalin!');
         });
     }
 
     function shareWhatsApp() {
-        const text = encodeURIComponent(`Halo! Saya baru saja menghitung di Kalkulator MBG.\n\nJumlah: ${currencySymbol.textContent}${amountInput.value}\nHasil: *${resDays.textContent} Hari MBG*\n\nCoba hitung punyamu juga!`);
+        const text = encodeURIComponent(`Halo! Saya baru saja menghitung di Kalkulator MBG.\n\nJumlah: ${currencySymbol.textContent}${amountInput.value}\nHasil: *${resDays.textContent} Hari MBG*\n\nCoba hitung punyamu juga di: https://kalkulator-mbg-hazel.vercel.app/`);
         window.open(`https://wa.me/?text=${text}`, '_blank');
     }
 });
